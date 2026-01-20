@@ -1,0 +1,223 @@
+:root {
+  /* fontes */
+  --fonte-secundaria: "Luckiest Guy";
+  /* cores */
+  --cor-primaria: #fff;
+  --cor-secundaria: #23272a;
+  --background-section: #f6f6f6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+}
+
+body {
+  background-color: #fff;
+}
+
+.header {
+  position: relative;
+  width: 100%;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+.conteudo-header {
+  margin: 26px;
+}
+
+.header img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  background-size: cover;
+}
+.texto-1 {
+  color: white; /* Cor contrastante se o fundo for escuro */
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+}
+
+.texto-1 h1 {
+  font-family: "Luckiest Guy";
+  color: var(--cor-primaria);
+  font-weight: 200;
+  text-transform: uppercase;
+  display: flex;
+  flex-wrap: wrap;
+  width: 45%;
+  margin-bottom: 24px;
+}
+
+.texto-1 p {
+  font-size: 16px;
+  font-weight: 100;
+  margin-bottom: 16px;
+}
+
+.botoes {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+button {
+  border: none;
+  border-radius: 28px;
+  width: 380px;
+  height: 54px;
+}
+
+.botao-2 {
+  background-color: var(--cor-secundaria);
+  color: var(--cor-primaria);
+}
+
+/* section 1 */
+.section-1,
+.section-2,
+.section-3,
+.section-4 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section-1 img,
+.section-2 img,
+.section-3 img {
+  margin-top: 26px;
+}
+
+h3 {
+  font-size: 24px;
+  font-weight: 800;
+  margin: 24px;
+}
+
+.section-1 p,
+.section-2 p,
+.section-3 p,
+.section-4 p {
+  font-weight: 300;
+  margin: 24px;
+}
+
+.section-2,
+.section-4 {
+  background-color: var(--background-section);
+}
+
+.section-4 h3 {
+  font-family: "Luckiest Guy";
+  margin-top: 26px;
+  padding-top: 26px;
+  font-weight: 200;
+  text-transform: uppercase;
+}
+
+.conteudo-4 img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 16px;
+}
+
+footer {
+  background-color: #23272a;
+  display: flex;
+  justify-content: center;
+  height: 130px;
+}
+
+footer img {
+  width: 40%;
+  height: auto;
+}
+
+/* responsividade */
+@media screen and (min-width: 450px) {
+  .header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 154px;
+  }
+
+  .conteudo-header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .texto-1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .texto-1 h1 {
+    width: 30%;
+    text-align: center;
+  }
+
+  .texto-1 p {
+    text-align: center;
+  }
+
+  .botoes {
+    display: flex;
+    flex-direction: row;
+  }
+  button {
+    width: auto;
+    padding: 0 20px;
+  }
+
+  .section-1,
+  .section-3 {
+    display: flex;
+    flex-direction: row;
+    padding: 0 154px;
+  }
+
+  .section-2 {
+    display: flex;
+    flex-direction: row-reverse;
+    padding: 0 154px;
+  }
+
+  .section-4 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .section-4 h3 {
+    text-align: center;
+    padding: 0 350px;
+  }
+
+  .section-4 p {
+    text-align: center;
+    padding: 0 150px;
+  }
+
+  footer img {
+    width: 10vw;
+    height: auto;
+  }
+}
